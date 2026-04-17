@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+notebooks/.ipynb_checkpoints/
+data/consumer_data.csv   # اختياري: إذا أردت تجاهل البيانات الفعلية
+.env
